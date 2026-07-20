@@ -1,3 +1,8 @@
+// Summary of the "Tutorial Rust Dasar" video, with unit tests.
+// This line tells Cargo to compile src/rust_basics_summary.rs as part of the crate,
+// which is what makes `cargo test` discover the tests inside it.
+mod rust_basics_summary;
+
 fn main() {
     println!("Hello, rust!");
 }
